@@ -1,4 +1,4 @@
-# Voice-Note
+# Kotone
 
 A fast, lightweight, **100% local-first** voice recorder and audio player that runs directly in your browser — **no uploads, no cloud storage, no accounts.**
 
